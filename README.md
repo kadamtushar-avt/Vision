@@ -1,4 +1,13 @@
+<div align="center">
+  <img src="assets/vision_logo.png" alt="Vision logo" width="600">
+
 # LangGraph RAG PDF Chatbot
+
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white)](https://langchain-ai.github.io/langgraph/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)](https://www.langchain.com/)
+</div>
 
 A Streamlit chatbot that lets users upload PDF documents, maintain separate chat threads, and ask questions about indexed documents. The project uses LangGraph for conversation state and LangChain integrations for retrieval and tools.
 
